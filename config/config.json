@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "Gokul@190598",
+    "database": "user_data_manager_dev",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "Gokul@190598",
+    "database": "user_data_manager_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "postgres",
+    "password": "Gokul@190598",
+    "database": "user_data_manager_prod",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+}
